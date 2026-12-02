@@ -9,6 +9,12 @@
 <p>
     <a asp-action="Create">Create New</a>
 </p>
+
+<form asp-action="Index" method="get">
+    <input type="text" class="from-control" placeholder="Pesquisar tutor..." />
+    <button type="submit" class="btn btn-primary">Pesquisar</button>
+    <a asp-action="Index" class="btn btn-secondary">Limpar</a>
+</form>
 <table class="table">
     <thead>
         <tr>

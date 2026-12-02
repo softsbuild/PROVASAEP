@@ -19,8 +19,14 @@ namespace PetShop.Controllers
         }
 
         // GET: Tutor
-        public async Task<IActionResult> Index()
+        public async Task<IActionResult> Index(string busca)
         {
+            var tutores = _context.Tutor.AsQueryable();
+
+            if (!string.IsNullOrEmpty(busca))
+            {
+                tutores = tutores.Where(t => t.Nome.Contains(busca) || t.Cpf.Contains(busca) || t.Telefone.Contains(busca));
+            }
             return View(await _context.Tutor.ToListAsync());
         }
 

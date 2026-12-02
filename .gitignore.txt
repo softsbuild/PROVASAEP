@@ -1,10 +1,12 @@
 #Visual Studio
-.vs/
+
 **/.vs/
 
 #Arquivos temporários
 bin/
 obj/
+**/bin/
+**/obj/
 
 #Banco de dados local e arquivos temporários
 *.db-shm

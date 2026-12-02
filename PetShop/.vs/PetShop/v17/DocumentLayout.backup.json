@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\views\\auth\\cadastro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\views\\auth\\cadastro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\models\\dbpetshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\models\\dbpetshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\models\\tutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\models\\tutor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\controllers\\tutorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\controllers\\tutorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\controllers\\agendamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\controllers\\agendamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|c:\\users\\aluno.senai\\desktop\\saep prova\\provasaep\\petshop\\petshop\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74919B13-38A7-411D-AEAD-6270CC5904D3}|PetShop\\PetShop.csproj|solutionrelative:petshop\\models\\agendamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PetShop\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PetShop\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAEwIwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:07:59.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "PetShop\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "PetShop\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:07:15.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "PetShop\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "PetShop\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:57:37.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TutorController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\TutorController.cs",
+              "RelativeDocumentMoniker": "PetShop\\Controllers\\TutorController.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\TutorController.cs",
+              "RelativeToolTip": "PetShop\\Controllers\\TutorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:57:08.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "PetShop\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\PetController.cs",
+              "RelativeToolTip": "PetShop\\Controllers\\PetController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:56:34.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgendamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\AgendamentoController.cs",
+              "RelativeDocumentMoniker": "PetShop\\Controllers\\AgendamentoController.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Controllers\\AgendamentoController.cs",
+              "RelativeToolTip": "PetShop\\Controllers\\AgendamentoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:56:04.677Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "PetShop\\Models\\Pet.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Pet.cs",
+              "RelativeToolTip": "PetShop\\Models\\Pet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:54:28.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tutor.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Tutor.cs",
+              "RelativeDocumentMoniker": "PetShop\\Models\\Tutor.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Tutor.cs",
+              "RelativeToolTip": "PetShop\\Models\\Tutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:54:12.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Program.cs",
+              "RelativeDocumentMoniker": "PetShop\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Program.cs",
+              "RelativeToolTip": "PetShop\\Program.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:53:04.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Agendamento.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Agendamento.cs",
+              "RelativeDocumentMoniker": "PetShop\\Models\\Agendamento.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\Agendamento.cs",
+              "RelativeToolTip": "PetShop\\Models\\Agendamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:52:01.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\appsettings.json",
+              "RelativeDocumentMoniker": "PetShop\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\appsettings.json",
+              "RelativeToolTip": "PetShop\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T11:48:36.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PetShop\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PetShop\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T13:01:44.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cadastro.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Auth\\Cadastro.cshtml",
+              "RelativeDocumentMoniker": "PetShop\\Views\\Auth\\Cadastro.cshtml",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Views\\Auth\\Cadastro.cshtml",
+              "RelativeToolTip": "PetShop\\Views\\Auth\\Cadastro.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:49:45.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbPetShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\DbPetShopContext.cs",
+              "RelativeDocumentMoniker": "PetShop\\Models\\DbPetShopContext.cs",
+              "ToolTip": "C:\\Users\\Aluno.senai\\Desktop\\SAEP PROVA\\PROVASAEP\\PetShop\\PetShop\\Models\\DbPetShopContext.cs",
+              "RelativeToolTip": "PetShop\\Models\\DbPetShopContext.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAADgvyoAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:51:13.143Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

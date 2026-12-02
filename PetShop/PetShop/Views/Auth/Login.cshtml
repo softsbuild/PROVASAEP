@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Login";
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - PetShop</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <style>
+        body {
+            background: #f1f3f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        .btn-login {
+            width: 100%;
+            background: #1769aa;
+            color: white;
+        }
+
+            .btn-login:hover {
+                background: #125487;
+                color: white;
+            }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+
+        <h2>PetShop</h2>
+        <p class="text-center text-muted">Acesse sua conta</p>
+
+        <form asp-controller="Auth" asp-action="Login" method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label class="form-label">Login</label>
+                <input type="text" name="login"
+                       class="form-control"
+                       placeholder="Digite seu login"
+                       required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Senha</label>
+                <input type="password" name="senha"
+                       class="form-control"
+                       placeholder="Digite sua senha"
+                       required />
+            </div>
+
+            @if (ViewBag.Erro != null)
+            {
+                <div class="alert alert-danger">
+                    @ViewBag.Erro
+                </div>
+            }
+
+            <button type="submit" class="btn btn-login">
+                Entrar
+            </button>
+
+        </form>
+
+        <hr />
+
+        <p class="text-center">
+            Não possui conta?
+            <a asp-controller="Auth" asp-action="Cadastro">
+                Cadastre-se
+            </a>
+        </p>
+
+    </div>
+</body>
+
+</html>

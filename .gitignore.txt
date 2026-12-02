@@ -1,11 +1,14 @@
 #Visual Studio
+.vs/
 **/.vs/
-.vscode/
 
 #Arquivos temporários
-**/bin/
-**/obj/
+bin/
+obj/
 
 #Banco de dados local e arquivos temporários
 *.db-shm
 *.db-wal
+
+#Arquivo do VS Code
+.vscode/
